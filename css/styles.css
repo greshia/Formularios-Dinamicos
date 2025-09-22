@@ -1,0 +1,45 @@
+:root{
+  --gap: 1rem;
+  --max-width: 1100px;
+  --bg: #f8f9fb;
+  --accent: #0b74de;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.4;margin:0;background:var(--bg);color:#000000}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+.header-grid{grid-template-columns:1fr auto 40px;align-items:center}
+.site-header{background:#ffa29e;border-bottom:1px solid #e4e7eb}
+.logo{margin:0}
+.main-nav{display:flex;gap:var(--gap)}
+.nav-link{text-decoration:none;padding:.4rem .6rem;border-radius:6px;color:inherit}
+.nav-link:hover{background:#fecbc9}
+.menu-toggle{display:none;background:transparent;border:0;font-size:1.25rem}
+.main-grid{display:grid;grid-template-columns:2fr 1fr;gap:var(--gap);align-items:start;padding:1.5rem 0}
+.hero{background:#ffb875;padding:1rem;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.api-cards{grid-template-columns:1fr 1fr;display:grid;gap:var(--gap);margin-top:1rem}
+.card{padding:0.8rem;border-radius:8px;border:1px solid #ffffff;background:#ffdfc2}
+.card img{max-width:100%;height:160px;object-fit:cover;border-radius:6px}
+.panel{background:#b7b16b;padding:1rem;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.todo-list{list-style:none;padding:0;margin:0}
+.todo-list li{display:flex;justify-content:space-between;padding:.4rem .25rem;border-bottom:1px solid #f1f4f7}
+.site-footer{margin-top:1.5rem;padding:1rem 0;text-align:center;color:#666}
+
+
+@media (max-width:900px){
+  .main-grid{grid-template-columns:1fr;}
+  .api-cards{grid-template-columns:1fr}
+}
+@media (max-width:650px){
+  .header-grid{grid-template-columns:1fr auto}
+  .menu-toggle{display:block}
+  .main-nav{display:none}
+  .main-nav.open{display:flex;flex-direction:column;gap:.5rem;position:absolute;left:1rem;top:64px;background:white;padding:.5rem;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+}
+
+ */
+.contact-grid{display:grid;grid-template-columns:2fr 1fr;gap:var(--gap);padding:1.5rem 0}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+
+button{cursor:pointer}
+input,textarea{width:100%;padding:.5rem;border:1px solid #ffa29e;border-radius:6px}
+label{display:block;margin-top:.6rem}

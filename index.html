@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inicio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container grid header-grid">
+      <h1 class="logo">Flores</h1>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="about.html" class="nav-link">Acerca</a>
+        <a href="contact.html" class="nav-link">Contacto</a>
+      </nav>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="container grid main-grid">
+    <section class="hero">
+      <h2>Flor es ser (Florecer) </h2>
+      <div class="api-cards grid">
+        <article class="card">
+          <h3>Frase aleatoria</h3>
+          <p id="quote">Pulsa el botón para cargar una frase</p>
+          <button id="load-quote">Cargar frase</button>
+        </article>
+        <article class="card">
+          <h3>Foto aleatoria de flores</h3>
+          <img id="dog-img" alt="Imagen aleatoria de flores" />
+          <button id="load-dog">Cargar imagen</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
